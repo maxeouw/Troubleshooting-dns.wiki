@@ -33,8 +33,7 @@ On peut alors vérifier le fichier named.conf du soa et on constate que le param
 
 On véririfie également le fichier named.conf du resolver et pouvons constater l'absence du parametre forward-only
 
-<img width="494" height="630" alt="2_named_resolver_pasbon" src="https://github.com/user-attachments/assets/131c48c3-d11f-4e5e-bff7-
-3ba511b30a13" />
+<img width="494" height="630" alt="2_named_resolver_pasbon" src="https://github.com/user-attachments/assets/35f226c9-0b8c-4693-b611-908383892d44" />
 
 ## 4. Solutions proposées
 
@@ -44,8 +43,7 @@ Les fichiers named.conf du soa et du resolver doivent etre modifiés. Coté du s
 
 Et pour le resolver, il faut integrer le parametre forward-only pour woodytoys.lab et 0.168.192.in-addr.arpa.
 
-<img width="479" height="677" alt="2_named_resolver_corrig‚" src="https://github.com/user-attachments/assets/e0211e42-9d02-4ae8-aa9a-
-43e172a7cc74" />
+<img width="479" height="677" alt="2_named_resolver_corrig‚" src="https://github.com/user-attachments/assets/868a7aa0-f31c-4a98-8fb7-88390040d854" />
 
 On peut maintenant tester la solution en faisant un ping vers www.woodytoys.lab:
 
