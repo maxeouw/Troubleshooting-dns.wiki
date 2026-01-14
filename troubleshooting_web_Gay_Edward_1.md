@@ -41,5 +41,13 @@ On déduit de la collecte des symptomes que le virtual host du serveur blog est 
 
 On confirme ici que le virtualhost est bien configuré sur le port 8000 
 
-## Proposition de solution
+## Solutions proposées
+
+On remplace donc le port 8000 par le port 80 dans le fichier de config du serveur blog:
+
+<img width="185" height="26" alt="image" src="https://github.com/user-attachments/assets/85b41b2f-6cee-46b3-8dc3-fb9bf7fa0498" />
+
+Apres avoir effectué les modifications, je redémarre le serveur apache et vérifie que le serveur blog est joiniable depuis le poste du directeur:
+
+<img width="487" height="100" alt="image" src="https://github.com/user-attachments/assets/1540ad1f-dcc4-4771-8760-58972e7d1b2b" />
 
