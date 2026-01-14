@@ -9,19 +9,19 @@ Usages de l'IA:
 
 Une fois le serveur appache démaré, nou essayons de joindre les site web www.woodytoys.lab et blog.woodytoys.lab depuis le poste client. Le site www.woodytoys.lab est joiniable sans probléme mais le blog.woodytoys.lab renvoie vers le site principal et non vers le blog. 
 
-(screen resultat blog.woodytoys)
+<img width="479" height="102" alt="image" src="https://github.com/user-attachments/assets/dc2d17a5-6639-45c9-b013-4ec11efa09bf" />
 
 ## Collecte des symptomes
 
 J'effectue la commande netstat -nltpu sur le serveur www pour en savoir plus:
 
-(screen netstat)
+<img width="973" height="112" alt="netstat_initial" src="https://github.com/user-attachments/assets/3688b12e-0173-4228-8343-6ea82ee873dd" />
 
 On constate que le serveur apache écoute sur le port 80 et le port 8000
 
 Je lance maintenant la commande apache2ctl -S afin de vérifier l'état du serveur apache:
 
-(screen verif apache)
+<img width="972" height="331" alt="verif_apache_1" src="https://github.com/user-attachments/assets/136d3a07-a7a4-48ae-985c-97afbbf8d4c5" />
 
 On constate ici que www.woodytoys.lab écoute sur le port 80 mais que blog.woodytoys.lab écoute lui sur le port 8000
 
