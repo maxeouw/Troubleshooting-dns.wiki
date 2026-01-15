@@ -3,9 +3,11 @@
 Gay Edward
 HE202251
 
-Usages de l'IA:
+**Usages de l'IA:** 
 
-## Identification du probléme
+l'IA à été utilisée ici comme piste de démarrage, en me suggérant de regarder toute anomalies présentes aprés entrée de la commande apache2ctl -S.
+
+## Identification du problème
 
 Une fois le serveur appache démarré, nous essayons de joindre les site web www.woodytoys.lab et blog.woodytoys.lab depuis le poste client. Le site www.woodytoys.lab est joiniable sans problème mais le blog.woodytoys.lab renvoie vers le site principal et non vers le blog. 
 
