@@ -3,9 +3,9 @@
 Gay Edward
 HE202251
 
-Usage de l'IA:
+Usage de l'IA: L'IA à été utilisée ici pour me suggérer de préciser index.html lors de l'entrée de la commande initiale sur le post du directeur.
 
-## Identification du probléme:
+## Identification du problème:
 
 Une fois avoir démarré apache, nous lancons depuis le poste du directeur les commandes links pour voir si l'on peut joindre les serveurs www.woodytoys.lab et blog.woodytoys.lab. On constate en premier lieu que le serveur www.woodytoys.lab n'est pas joignable avec cette commande.
 
@@ -19,12 +19,12 @@ Nous lancons en premier lieu une capture wireshark au niveau du poste du directe
 
 On ne constate ici aucun probléme, le dns renvoie bien vers www.woodytoys.lab.
 
-Apres verification la page index.html est toujours existante et peut etre accédée via la commande suivante sur le poste du directeur:
+Apres vérification la page index.html est toujours existante et peut etre accédée via la commande suivante sur le poste du directeur:
 
 <img width="615" height="30" alt="image" src="https://github.com/user-attachments/assets/ffa06f9a-c06d-4f56-8f4d-f0b047896201" />
 <img width="560" height="109" alt="image" src="https://github.com/user-attachments/assets/2c5a7be7-0840-4434-916a-c9dea03395ca" />
 
-On déduit donc que le probléme vient surement du fichier de config de www.woodytoys.lab
+On déduit donc que le problème vient surement du fichier de config de www.woodytoys.lab
 
 ## Résolution du probléme:
 
