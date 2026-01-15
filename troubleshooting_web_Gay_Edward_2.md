@@ -3,7 +3,9 @@
 Gay Edward
 HE202251
 
-Usage de l'IA: L'IA à été utilisée ici pour me suggérer de préciser index.html lors de l'entrée de la commande initiale sur le post du directeur.
+**Usage de l'IA:**
+
+ L'IA à été utilisée ici pour me suggérer de préciser index.html lors de l'entrée de la commande initiale sur le post du directeur.
 
 ## Identification du problème:
 
